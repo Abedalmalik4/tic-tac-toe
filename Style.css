@@ -1,0 +1,39 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+
+.Game_grid{
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+     
+}
+
+.Box_style{
+    border: 1px solid black;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #a8a8a8;
+    
+   
+}
+
+.xmarker_style{
+    color: red;
+    font-size: 50px;
+}
+.omarker_style{
+    color: blue;
+    font-size: 50px;
+}
+
+
+
+
